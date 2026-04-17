@@ -1,6 +1,12 @@
 # Errors
+## Understanding Errors:
+Errors defined below are **not** errors called by R, but are errors called by the Rust backend of DeepCorr (this awesome library). You will know you have "tripped" a DeepCorr error as you are alerted in your R console with an error code and a link explaining the error. The code will be a character (e.g., N, K, D, C) following by a three digit number, heavily inspired by the Rust error handling system. 
 
-This page explains errors which you can lookup numerically. 
+The letter indicates what part of DeepCorr experience the error:
+- **N** >> Normalisation
+- **K** >> Clustering
+- **D** >> Deep Learning
+- **C** >> Canonical Correlation Analysis
 
 ## N101
 ### "Input data is empty"
