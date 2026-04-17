@@ -38,10 +38,21 @@ This error occurs when you try to run a normalisation function which does not ex
 example_matrix <- matrix(c(1, 8, 3, 2), nrow = 2)
 
 result <- try(normalize(example_matrix, method = "fake_method", epsilon = NULL))
-
+```
 This returns error N103. To resolve this error, ensure you are calling a normalisation method handled by DeepCorr. Current normalisation methods are:
 - Z-Score
 - Min Max
 - Cosine
 - (Updated 17/04/26)
+
+Call those methods as such:
+
+```R
+example_matrix <- matrix(c(1, 8, 3, 2), nrow = 2)
+
+# zscore
+zscore_result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
+
+# zscore
+zscore_result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
 ```
