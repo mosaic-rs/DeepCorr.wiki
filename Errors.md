@@ -53,6 +53,9 @@ example_matrix <- matrix(c(1, 8, 3, 2), nrow = 2)
 # zscore
 zscore_result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
 
-# zscore
-zscore_result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
+# minmax
+minmax_result <- try(normalize(example_matrix, method = "minmax", epsilon = NULL))
+
+# cosine
+cosine_result <- try(normalize(example_matrix, method = "cosine", epsilon = NULL))
 ```
