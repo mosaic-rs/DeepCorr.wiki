@@ -17,7 +17,7 @@ result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
 This returns error N101. To resolve this error, ensure you are not passing an empty matrix as seen above.
 
 ## N102
-### Zero-magnitude vector found at row {0}
+### "Zero-magnitude vector found at row {0}"
 
 This error occurs where every element in a matrix row is zero. This error is most common with Cosine normalisation. An example of tripping the error:
 
@@ -28,4 +28,20 @@ result <- try(normalize(zero_row_matrix, method = "cosine", epsilon = NULL))
 ```
 
 This returns error N102. To resolve this error, ensure there is at least one value > 0 per row of your matrix. This error is usually handled automatically by the epsilon. 
+
 ## N103
+### "Invalid Normalisation Method"
+
+This error occurs when you try to run a normalisation function which does not exist. An example of tripping the error:
+
+``` R
+example_matrix <- matrix(c(1, 8, 3, 2), nrow = 2)
+
+result <- try(normalize(example_matrix, method = "fake_method", epsilon = NULL))
+
+This returns error N103. To resolve this error, ensure you are calling a normalisation method handled by DeepCorr. Current normalisation methods are:
+- Z-Score
+- Min Max
+- Cosine
+- (Updated 17/04/26)
+```
