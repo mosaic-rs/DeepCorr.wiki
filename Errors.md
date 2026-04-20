@@ -35,6 +35,8 @@ result <- try(normalize(zero_row_matrix, method = "cosine", epsilon = NULL))
 
 This returns error N102. To resolve this error, ensure there is at least one value > 0 per row of your matrix. This error is usually handled automatically by the epsilon. 
 
+_**Note:** DeepCorr is a rust-based program which is zero-indexed, unlike R which is one-indexed. If you are using DeepCorr in R, the row number the error message cites will appear to be one less than it is. For example, if it says error on row **1**, it is in fact an error on row **2**_
+
 ## N103
 ### "Invalid Normalisation Method"
 
