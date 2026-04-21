@@ -3,11 +3,11 @@
 Errors defined below are **not** errors called by R, but are errors called by the Rust backend of DeepCorr (this awesome library). You will know you have "tripped" a DeepCorr error as you are alerted in your R console with an error code and a link explaining the error. The code will be a character (e.g., N, K, D, C) following by a three digit number, heavily inspired by the Rust error handling system. 
 
 The letter indicates what part of DeepCorr experience the error:
-- **N** >> [Normalisation](http://example.com)
-- **K** >> Clustering
-- **T** >> Tensors
-- **D** >> Deep Learning
-- **C** >> Canonical Correlation Analysis
+- **N** >> [Normalisation](https://github.com/mosaic-rs/DeepCorr/wiki/Errors#normalisation-errors)
+- **K** >> [Clustering](https://github.com/mosaic-rs/DeepCorr/wiki/Errors#clustering-errors)
+- **T** >> [Tensors](https://github.com/mosaic-rs/DeepCorr/wiki/Errors#tensor-errors)
+- **D** >> [Deep Learning](https://github.com/mosaic-rs/DeepCorr/wiki/Errors#deep-learning-errors)
+- **C** >> [Canonical Correlation Analysis](https://github.com/mosaic-rs/DeepCorr/wiki/Errors#canonical-correlation-analyis-errors)
 
 ## Normalisation Errors
 
