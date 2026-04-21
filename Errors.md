@@ -5,11 +5,14 @@ Errors defined below are **not** errors called by R, but are errors called by th
 The letter indicates what part of DeepCorr experience the error:
 - **N** >> Normalisation
 - **K** >> Clustering
+- **T** >> Tensors
 - **D** >> Deep Learning
 - **C** >> Canonical Correlation Analysis
 
-## N101
-### "Input data is empty"
+## Normalisation Errors
+
+### N101
+#### "Input data is empty"
 
 This error occurs when the input data is empty. An example of causing the error below:
 
@@ -22,8 +25,8 @@ result <- try(normalize(example_matrix, method = "zscore", epsilon = NULL))
 
 This returns error N101. To resolve this error, ensure you are not passing an empty matrix as seen above.
 
-## N102
-### "Zero-magnitude vector found at row {0}"
+### N102
+#### "Zero-magnitude vector found at row {0}"
 
 This error occurs where every element in a matrix row is zero. This error is most common with Cosine normalisation. An example of tripping the error:
 
@@ -37,8 +40,8 @@ This returns error N102. To resolve this error, ensure there is at least one val
 
 _**Note:** DeepCorr is a rust-based program which is zero-indexed, unlike R which is one-indexed. If you are using DeepCorr in R, the row number the error message cites will appear to be one less than it is. For example, if it says error on row **1**, it is in fact an error on row **2**_
 
-## N103
-### "Invalid Normalisation Method"
+### N103
+#### "Invalid Normalisation Method"
 
 This error occurs when you try to run a normalisation function which does not exist. An example of tripping the error:
 
@@ -67,3 +70,12 @@ minmax_result <- try(normalize(example_matrix, method = "minmax", epsilon = NULL
 # cosine
 cosine_result <- try(normalize(example_matrix, method = "cosine", epsilon = NULL))
 ```
+
+## Tensor Errors
+
+### T101
+#### "Input data is empty"
+
+This error occurs when the input data is empty.
+__Fix coming soon...__
+
